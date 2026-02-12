@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>FILM.RU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="logo">FILM<span>.RU</span></div>
+            <nav>
+                <a id="allBtn">🎬 Смотреть онлайн</a>
+                <a id="trendsBtn">🔥 Сериалы</a>
+                <a id="podborkiBtn">📁 Подборки</a>
+                <a id="logoutBtn">🚪 Выйти</a>
+            </nav>
+        </aside>
+        <main class="content">
+            <div class="topbar">
+                <input type="text" id="search" placeholder="Поиск по названию...">
+            </div>
+            <h2>Популярные фильмы</h2>
+            <div id="movies" class="movies"></div>
+        </main>
+    </div>
+    <a href="#" class="login-top">Войти</a>
+
+    <div id="movie-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-poster">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title"></h2>
+                    <div class="modal-meta">
+                        <span id="modal-year"></span>, триллер, США, 12+
+                    </div>
+                    <div class="modal-ratings">
+                        <span class="imdb-label">⭐ Imdb <span id="modal-rating"></span></span>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-watch">Буду смотреть</button>
+                        <button class="btn-plus">+</button>
+                    </div>
+                    <div class="modal-details">
+                        <p><span>время</span> 1 час 58 минуты</p>
+                        <p><span>⚠</span> Нашли ошибку?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="login-modal" class="modal-cosmic">
+        <div class="login-wrapper">
+            <div class="rgb-border"></div>
+            <div class="login-card-dark">
+                <span class="close-cosmic" onclick="closeLogin()">&times;</span>
+
+                <div class="login-content">
+                    <h1 class="logo-text">FILM<span>.RU</span></h1>
+                    <h3>С возвращением!</h3>
+                    <p class="subtitle">Войдите, чтобы сохранять подборки</p>
+                    <form id="login-form-advanced">
+                        <div class="input-field">
+                            <i class="icon-user"></i>
+                            <input type="text" placeholder="Логин" required>
+                        </div>
+                        <div class="input-field">
+                            <i class="icon-lock"></i>
+                            <input type="password" placeholder="Password" required>
+                        </div>
+
+                        <button type="submit" class="btn-login-red">Войти в профиль</button>
+                    </form>
+
+                    <div class="login-footer">
+                        <p>Нет аккаунта? <a href="#">Зарегистрироваться</a></p>
+                        <a href="#" class="forgot-pass">Забыли пароль?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
